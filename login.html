@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ar" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تسجيل الدخول - عالم السيارات</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="login-body">
+
+    <div class="login-container">
+        <div id="login-form" class="form-wrapper">
+            <h1 class="form-title">تسجيل الدخول</h1>
+            <form action="#" method="post">
+                <div class="input-group">
+                    <input type="email" name="email" required>
+                    <label>البريد الإلكتروني</label>
+                </div>
+                <div class="input-group">
+                    <input type="password" name="password" required minlength="8">
+                    <label>كلمة المرور</label>
+                </div>
+                <button type="submit" class="submit-btn">دخول</button>
+                <p class="form-switch">ليس لديك حساب؟ <a href="#" onclick="return showSignupForm();">أنشئ حساباً جديداً</a></p>
+            </form>
+        </div>
+        <div id="signup-form" class="form-wrapper" style="display: none;">
+            <h1 class="form-title">إنشاء حساب جديد</h1>
+            <form action="#" method="post">
+                <div class="input-group">
+                    <input type="text" name="fullname" required>
+                    <label>الاسم الكامل</label>
+                </div>
+                <div class="input-group">
+                    <input type="email" name="email" required>
+                    <label>البريد الإلكتروني</label>
+                </div>
+                <div class="input-group">
+                    <input type="password" name="password" id="signup-password" required minlength="8">
+                    <label>كلمة المرور</label>
+                </div>
+                <div class="input-group">
+                    <input type="password" name="confirm_password" id="confirm-password" required>
+                    <label>تأكيد كلمة المرور</label>
+                </div>
+                <button type="submit" class="submit-btn">إنشاء الحساب</button>
+                <p class="form-switch">لديك حساب بالفعل؟ <a href="#" onclick="return showLoginForm();">سجل الدخول</a></p>
+            </form>
+        </div>
+    </div>
+
+    
+    <script src="js/script.js"></script>
+
+</body>
+</html>
+

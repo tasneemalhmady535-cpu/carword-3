@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>معرض السيارات - عالم السيارات</title>
+  <!-- ربط ملف التنسيق -->
+  <link rel="stylesheet" href="css/style.css">
+  <!-- ربط أيقونات Font Awesome -->
+  <link rel="stylesheet" href="fontawesome/css/all.min.css">
+</head>
+<body>
+
+  <!-- ==================== Header ==================== -->
+  <header>
+    <div class="start-header">
+      <div class="logo">
+        <h1>عالم <span>السيارات</span></h1>
+      </div>
+    </div>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="index.html">الرئيسية</a></li>
+        <li><a href="gallery.html">المعرض</a></li>
+        <li><a href="services.html">خدماتنا</a></li>
+        <li><a href="about.html">نبذة عنا</a></li>
+        <li><a href="contact.html">تواصل معنا</a></li>
+      </ul>
+    </nav>
+    <div class="end-header">
+      <form action="#" method="get">
+        <input type="search" name="q" placeholder="ابحث عن سيارة...">
+      </form>
+      <a href="login.html" class="login-btn">تسجيل الدخول</a>
+    </div>
+    <div class="menu-toggle">
+      <i class="fas fa-bars"></i>
+    </div>
+  </header>
+
+  <!-- ==================== Gallery Section ==================== -->
+  <main class="gallery-page">
+    <div class="container">
+      <h1 class="gallery-title">تصفح معرض السيارات</h1>
+
+      <div class="gallery">
+        <!-- السيارة الكبيرة يسار -->
+        <div class="card big">
+        </div>
+
+        <!-- السيارات الصغيرة يمين -->
+        <div class="card small">
+          <img src="images/tesla_model_y.jpg" alt="تسلا موديل Y">
+          <div class="card-content">
+            <h3>تسلا موديل Y</h3>
+            <p>يبدأ من 45,000$</p>
+        </div></div>
+        <div class="card small">
+          <img src="images/ford_mustang.jpg" alt="فورد موستانج">
+          <div class="card-content">
+            <h3>فورد موستانج (2025)</h3>
+            <p>يبدأ من 35,000$</p>
+        </div>
+      
+    </div>
+  </main>
+
+  <!-- ==================== Footer ==================== -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-section about">
+        <h1 class="logo-text">عالم <span>السيارات</span></h1>
+        <p>وجهتك الأولى لاستكشاف وشراء أحدث السيارات في السوق.</p>
+      </div>
+      <div class="footer-section links">
+        <h2>روابط سريعة</h2>
+        <ul>
+          <li><a href="index.html">الرئيسية</a></li>
+          <li><a href="gallery.html">المعرض</a></li>
+          <li><a href="services.html">خدماتنا</a></li>
+          <li><a href="about.html">نبذة عنا</a></li>
+          <li><a href="contact.html">تواصل معنا</a></li>
+        </ul>
+      </div>
+      <div class="footer-section contact-info">
+        <h2>تواصل معنا</h2>
+        <span><i class="fas fa-phone"></i> &nbsp; +967-123-456-789</span>
+        <span><i class="fas fa-envelope"></i> &nbsp; info@carworld.com</span>
+        <div class="socials">
+          <a href="#"><i class="fab fa-facebook"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      &copy; 2025 | عالم السيارات | جميع الحقوق محفوظة
+    </div>
+  </footer>
+
+  <!-- ربط ملف الجافاسكريبت -->
+  <script src="js/script.js"></script>
+</body>
+</html>
